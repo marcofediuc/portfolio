@@ -304,10 +304,10 @@ export default function HomePage() {
                   BSc (Hons) Computer Science
                 </p>
                 <p className="text-xs text-sky-300">
-                  Specialization in Cloud Computing · OPIT
+                  Specialization in Cloud Computing · OPIT (MFHEA EQF 6, 180 ECTS)
                 </p>
                 <p className="mt-2 font-mono text-xs text-slate-400">
-                  Aug 2026 · Transcript 99/100 across 25 modules
+                  Aug 2026 (fast-track) · Transcript 99/100 across 25 modules
                 </p>
               </SpotlightCard>
 
@@ -320,10 +320,16 @@ export default function HomePage() {
                     <Award size={16} />
                   </span>
                   <h3 className="text-sm font-semibold text-white">
-                    Certifications &amp; Awards
+                    Programs, Certifications &amp; Awards
                   </h3>
                 </div>
                 <ul className="mt-3 space-y-2 text-xs text-slate-300">
+                  <li className="flex items-center justify-between gap-2">
+                    <span>Amazon AWE Program (Tirith)</span>
+                    <span className="font-mono text-emerald-300">
+                      5-Person Team
+                    </span>
+                  </li>
                   <li className="flex items-center justify-between gap-2">
                     <span>Microsoft Azure Fundamentals</span>
                     <span className="font-mono text-emerald-300">AZ-900</span>
@@ -335,7 +341,7 @@ export default function HomePage() {
                     </span>
                   </li>
                   <li className="flex items-center justify-between gap-2">
-                    <span>OPIT Hackathon</span>
+                    <span>OPIT Hackathon (Memocare AI)</span>
                     <span className="font-mono text-slate-400">
                       3rd Place (Team)
                     </span>
