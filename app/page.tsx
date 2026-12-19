@@ -304,10 +304,10 @@ export default function HomePage() {
                   BSc (Hons) Computer Science
                 </p>
                 <p className="text-xs text-sky-300">
-                  Specialization in Cloud Computing · OPIT (MFHEA EQF 6, 180 ECTS)
+                  Specialization in Cloud Computing · OPIT (180 ECTS)
                 </p>
                 <p className="mt-2 font-mono text-xs text-slate-400">
-                  Aug 2026 (fast-track) · Transcript 99/100 across 25 modules
+                  Completed Aug 2026 · First-Class Honours
                 </p>
               </SpotlightCard>
 
